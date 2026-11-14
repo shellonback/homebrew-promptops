@@ -1,9 +1,9 @@
 cask "promptops" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.1.7"
-  sha256 arm:   "cf5ab0948092c4a5d5c4620ccc15fcb6c0a38807b850acdfdc8ba80768caa48b",
-         intel: "786721527ed7709fbbc0919a01a1c7efeb63c1a6429d202247de511ed24d732d"
+  version "2.2.7"
+  sha256 arm:   "14d2858a035c60b5c5209ab1b57a7a9485989f46dc95e68fe85baeb17353eaef",
+         intel: "3cdf1add0eb2f472c8546a3bb73a32cf2af2a608cba178ede866586564107288"
 
   url "https://github.com/shellonback/promptops/releases/download/v#{version}/PromptOps-Desktop-#{version}-#{arch}.dmg"
   name "PromptOps Desktop"
